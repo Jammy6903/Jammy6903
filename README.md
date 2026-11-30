@@ -1,5 +1,10 @@
 ## Hi there 👋
 
+Hi! I'm a Java/Go/Svelte developer!
+I have experience in writing Minecraft plugins, Discord bots, reactive websites and backend services.
+
+Currently working on the Monkey Paw Minecraft server, developing plugins for a furry-focused community.
+
 <!--
 **Jammy6903/Jammy6903** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
